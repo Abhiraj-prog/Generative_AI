@@ -1,0 +1,39 @@
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+#template 
+# template =PromptTemplate(
+#     template = """
+#     Summarize the reseach paper entitiled "{paper_input}" with the following specifications :
+#     Explanation Style: {style_input}
+#     Explanation Length: {length_input}
+#     If certain information is not available in the paper, please mention that it is not available instead of making assumptions.
+    
+#   """,
+#   input_variables = ["paper_input", "style_input", "length_input"],
+#   validate_template = True
+# )

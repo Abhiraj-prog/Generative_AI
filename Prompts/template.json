@@ -1,0 +1,18 @@
+{
+    "name": null,
+    "input_variables": [
+        "length_input",
+        "paper_input",
+        "style_input"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n    Summarize the reseach paper entitiled \"{paper_input}\" with the following specifications :\n    Explanation Style: {style_input}\n    Explanation Length: {length_input}\n    If certain information is not available in the paper, please mention that it is not available instead of making assumptions.\n    \n  ",
+    "template_format": "f-string",
+    "validate_template": true,
+    "_type": "prompt"
+}
+
